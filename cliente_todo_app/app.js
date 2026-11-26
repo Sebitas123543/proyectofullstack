@@ -3,7 +3,7 @@
  * Realiza peticiones asíncronas con Fetch a la API de FastAPI + MongoDB
  */
 
-const API_URL = "http://127.0.0.1:8000/tareas";
+const API_URL = "http://proyectofullstack.onrender.com/tareas";
 
 const formTarea = document.getElementById("form-tarea");
 const inputTitulo = document.getElementById("titulo");
